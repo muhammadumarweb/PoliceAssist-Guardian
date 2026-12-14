@@ -1,0 +1,7 @@
+{
+  "helpline_15":           {"status": "operational", "note": "Emergency helpline 15 is answering calls normally across the district."},
+  "online_fir_portal":     {"status": "degraded",    "note": "Online complaint portal is slow and SMS tracking codes are delayed; fix in progress."},
+  "safe_city_cameras":     {"status": "outage",      "note": "Safe City cameras on Mall Road are offline due to a fibre cut; engineers on site."},
+  "character_certificate": {"status": "operational", "note": "Police character certificate service is running normally at front desks and online."},
+  "vehicle_verification":  {"status": "operational", "note": "Stolen vehicle verification by registration number is running normally."}
+}

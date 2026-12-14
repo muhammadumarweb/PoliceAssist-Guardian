@@ -1,0 +1,10 @@
+[
+  {"citizen_id": "CIT-101", "name": "Ali Raza",       "police_station": "Gulberg",         "phone": "+92-300-*****21", "cnic": "35202-*****21-1", "verification": "verified"},
+  {"citizen_id": "CIT-102", "name": "Sara Khan",      "police_station": "Clifton",         "phone": "+92-321-*****84", "cnic": "42301-*****84-2", "verification": "verified"},
+  {"citizen_id": "CIT-103", "name": "Usman Tariq",    "police_station": "Kohsar",          "phone": "+92-333-*****09", "cnic": "61101-*****09-3", "verification": "verified"},
+  {"citizen_id": "CIT-104", "name": "Ayesha Malik",   "police_station": "Model Town",      "phone": "+92-345-*****56", "cnic": "35202-*****56-4", "verification": "pending"},
+  {"citizen_id": "CIT-105", "name": "Bilal Ahmed",    "police_station": "Civil Lines",     "phone": "+92-301-*****73", "cnic": "33100-*****73-5", "verification": "verified"},
+  {"citizen_id": "CIT-106", "name": "Hina Javed",     "police_station": "Saddar",          "phone": "+92-322-*****40", "cnic": "42201-*****40-6", "verification": "verified"},
+  {"citizen_id": "CIT-107", "name": "Faisal Qureshi", "police_station": "Cantt",           "phone": "+92-334-*****12", "cnic": "36302-*****12-7", "verification": "failed"},
+  {"citizen_id": "CIT-108", "name": "Zainab Noor",    "police_station": "University Town", "phone": "+92-346-*****95", "cnic": "17301-*****95-8", "verification": "pending"}
+]
